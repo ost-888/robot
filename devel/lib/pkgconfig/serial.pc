@@ -1,0 +1,8 @@
+prefix=/home/ost/racecar_ws/devel
+
+Name: serial
+Description: Description of serial
+Version: 1.2.1
+Cflags: -I/home/ost/racecar_ws/src/racecar/system/serial/include
+Libs: -L${prefix}/lib -lserial -lrt -lpthread
+Requires: 
